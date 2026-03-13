@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cv-docx-localizer-kit"
+version = "0.1.0"
+description = "A reusable toolkit and Codex skill for CV DOCX localization, translation QA, and Word-based layout rendering."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "python-docx>=1.2.0",
+  "lxml>=6.0.0",
+  "pymupdf>=1.27.0",
+  "pywin32>=311; platform_system == 'Windows'",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0.0",
+]
+
+[project.scripts]
+cv-docx-inspect = "cv_docx_localizer.docx_outline:main"
+cv-docx-render = "cv_docx_localizer.word_render:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

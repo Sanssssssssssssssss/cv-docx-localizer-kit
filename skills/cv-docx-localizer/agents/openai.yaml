@@ -1,0 +1,4 @@
+interface:
+  display_name: "CV Docx Localizer"
+  short_description: "Translate and polish bilingual CV DOCX files."
+  default_prompt: "Use $cv-docx-localizer to translate an English CV into polished Chinese while preserving DOCX structure and layout."
