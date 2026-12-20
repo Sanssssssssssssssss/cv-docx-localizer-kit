@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./docs/media/layout.webp" width="100%" alt="A transparent ruler spans two resume layouts, matching section headings and columns across languages.">
+</p>
+
 # CV Docx Localizer Kit
 
 `cv-docx-localizer-kit` is a standalone project for translating and polishing CV or resume `.docx` files, with a strong bias toward English-to-Chinese localization that preserves structure, typography, and page layout.
