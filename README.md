@@ -65,3 +65,7 @@ The repository ignores working folders such as `workspace/`, `input/`, `output/`
 ## Detailed usage
 
 See [docs/USAGE.md](docs/USAGE.md).
+
+## License
+
+The original DOCX outline extractor, its test, and the listed skill instructions and references use [MIT + NO CLAUDE (MITNC-1.0)](LICENSE). The rendering tools, PyMuPDF, and documents you process are outside this grant.

@@ -1,5 +1,6 @@
 ---
 name: cv-docx-localizer
+license: See LICENSE for the scope of MITNC-1.0
 description: Translate and polish CV or resume `.docx` files into professional Chinese deliverables while preserving document structure, emphasis, tables, and page layout. Use when Codex needs to localize an English CV, tighten Chinese resume wording, inspect DOCX paragraph/table structure before editing, render a DOCX through Microsoft Word for visual QA, or produce a refined translated copy instead of overwriting the source file.
 ---
 
