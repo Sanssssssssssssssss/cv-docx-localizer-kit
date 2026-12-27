@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 414 86" width="414" height="86" role="img" aria-labelledby="name desc">
+  <title id="name">CV Localizer</title>
+  <desc id="desc">A transparent ruler runs across two overlapping sheets of a résumé.</desc>
+<defs>
+  <path id="cv" d="M132 24C109 13 92 34 97 51C100 63 117 64 126 54M145 21L150 60L177 21"/>
+  <path id="localizer" d="M195 21L187 59H206
+    M230 36C214 33 208 61 221 60C234 60 241 34 228 36
+    M260 40C248 26 234 58 248 60Q253 61 257 56
+    M285 39C275 26 258 54 269 60Q276 62 282 52M286 36L281 59
+    M304 20Q294 57 296 59Q298 62 303 57
+    M320 36L315 59M333 36H350L328 59H346
+    M356 51C380 48 377 29 363 38C351 47 352 69 371 56
+    M387 36L382 59M385 48Q394 34 401 36"/>
+  <g id="titles">
+    <use xlink:href="#cv"/><use xlink:href="#localizer"/>
+  </g>
+</defs>
+<g fill="none" stroke-linejoin="round" stroke-linecap="round">
+  <use xlink:href="#titles" stroke="#fcf3df" stroke-width="15"/>
+  <use xlink:href="#cv" stroke="#153b4e" stroke-width="9"/>
+  <use xlink:href="#localizer" stroke="#016666" stroke-width="7.5"/>
+  <circle cx="323" cy="22" r="6" fill="#e45f23" stroke="#fcf3df" stroke-width="3"/>
+  <path d="M92 73Q196 63 354 70L292 71" stroke="#fff3db" stroke-width="5"/>
+  <path d="M92 73Q196 63 354 70L292 71" stroke="#d65320" stroke-width="2.7"/>
+  <path d="M16 67L9 17L51 9L59 65Z" stroke="#fff4db" stroke-width="7"/>
+  <path d="M16 67L9 17L51 9L59 65Z" fill="#f8b179" stroke="#203a48" stroke-width="3"/>
+  <path d="M26 12H60L74 26V75H26Z" stroke="#fff4db" stroke-width="7"/>
+  <path d="M26 12H60L74 26V75H26Z" fill="#fff7e5" stroke="#153b4e" stroke-width="3.4"/>
+  <path d="M60 13V26H73" fill="#7ccbbb" stroke="#153b4e" stroke-width="2.6"/>
+  <path d="M35 25H51" stroke="#016666" stroke-width="5"/>
+  <path d="M35 35H64M35 41H49M35 63H62" stroke="#153b4e" stroke-width="2.6"/>
+  <path d="M9 47H83V59H9Z" stroke="#fff4db" stroke-width="6.5"/>
+  <path d="M9 47H83V59H9Z" fill="#89dcca" stroke="#153b4e" stroke-width="2.5"/>
+  <path d="M15 48V53M21 48V51M27 48V53M33 48V51M39 48V53M45 48V51M51 48V53M57 48V51M63 48V53M69 48V51M75 48V53" stroke="#016666" stroke-width="1.6"/>
+  <circle cx="394" cy="59" r="3.8" fill="#df5820"/>
+</g>
+</svg>

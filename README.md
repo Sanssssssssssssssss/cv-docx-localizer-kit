@@ -1,29 +1,45 @@
 <p align="center">
+  <img src="./docs/media/wordmark.svg" width="349" alt="">
+</p>
+
+<h1 align="center">CV Docx Localizer Kit</h1>
+
+<p align="center">
   <img src="./docs/media/layout.webp" width="100%" alt="A transparent ruler spans two resume layouts, matching section headings and columns across languages.">
 </p>
 
-# CV Docx Localizer Kit
+<p align="center">
+  <strong>Translate an English CV into Chinese and check the fit in Word.</strong><br>
+  Inspect the DOCX first, then review the translated copy as a PDF and one PNG per page.
+</p>
 
-`cv-docx-localizer-kit` is a standalone project for translating and polishing CV or resume `.docx` files, with a strong bias toward English-to-Chinese localization that preserves structure, typography, and page layout.
+<p align="center">
+  <a href="#quick-start"><strong>Quick start</strong></a> &nbsp;·&nbsp; <a href="./skills/cv-docx-localizer/SKILL.md">Codex skill</a> &nbsp;·&nbsp; <a href="./docs/USAGE.md">Usage guide</a>
+</p>
 
-It includes both:
+## Quick start
 
-- a reusable Codex skill
-- installable Python utilities
-- detailed usage docs
-- basic tests
+From the repository root, install the Python tools with Python 3.11 or later.
+
+```powershell
+py -m pip install -e .[dev]
+```
+
+Inspect the source paragraphs, styles and tables. Add `--runs` to see which words carry emphasis.
+
+```powershell
+cv-docx-inspect workspace\input\candidate-cv.docx
+```
+
+Translate into a new file with the [Codex skill](skills/cv-docx-localizer/SKILL.md). On Windows with Microsoft Word installed, render that copy for review.
+
+```powershell
+cv-docx-render workspace\output\candidate-cv-zh.docx tmp\rendered
+```
 
 ## What this project solves
 
-CV localization is not just translation. A usable workflow has to:
-
-- inspect DOCX paragraph and table structure before editing
-- preserve dates, metrics, links, and technical terms
-- localize content into professional Chinese
-- polish typography conservatively
-- render the final DOCX through Microsoft Word for layout QA
-
-This project packages that workflow into a reusable engineering-style toolkit.
+English and Chinese text wrap differently. A job title that spills onto a second line can shift every date below it. Compare the rendered pages with the original and shorten the wording before changing the type size. Keep the section order, dates, metrics, links and technical terms intact.
 
 ## Project layout
 
@@ -37,26 +53,6 @@ This project packages that workflow into a reusable engineering-style toolkit.
   - basic automated coverage for non-Word logic
 - `docs/USAGE.md`
   - detailed setup and usage instructions
-
-## Quick start
-
-Install locally:
-
-```powershell
-py -m pip install -e .[dev]
-```
-
-Inspect a CV:
-
-```powershell
-cv-docx-inspect workspace\input\candidate-cv.docx
-```
-
-Render a DOCX for visual QA:
-
-```powershell
-cv-docx-render workspace\output\candidate-cv-zh.docx tmp\rendered
-```
 
 ## Safety
 
